@@ -30,7 +30,7 @@ I automate everything and love to try things out — always staying curious help
 - [**siemens/simatic-s7-webserver-api**](https://github.com/siemens/simatic-s7-webserver-api): Library and tools for industrial automation, enabling seamless integration with Siemens S7 PLCs.
 - [**KircMax/UA-.NETStandard**](https://github.com/KircMax/UA-.NETStandard): OPC UA reference implementation and tools.
 - [**KircMax/WebAppManager**](https://github.com/KircMax/WebAppManager): Web application management made simple.
-- [**KircMax/REST_S71500_WebApi**](https://github.com/KircMax/REST_S71500_WebApi): REST API for S7-1500 PLCs.
+- [**KircMax/REST_S71500_WebApi**](https://github.com/KircMax/REST_S71500_WebApi): REST API (represantation) for S7-1500 PLCs.
 
 ---
 
@@ -44,7 +44,7 @@ I automate everything and love to try things out — always staying curious help
 ## ⚡ Fun Facts
 
 - 🚴‍♂️ Love cycling — it keeps my mind fresh and inspired.
-- ⚽ Big fan of soccer and volleyball, and also enjoy running.
+- ⚽ Big fan of soccer, volleyball, and also enjoy running.
 - 🧑‍🔬 Always exploring new tech, frameworks, and ways to automate everything!
 
 ---
